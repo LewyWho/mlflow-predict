@@ -1,0 +1,20 @@
+artifact_path: file:C:/Users/Lewy/Documents/II/mlruns/1/models/m-856911f8b0e846338ecf86024e609a64/artifacts
+flavors:
+  python_function:
+    data: model.statsmodels
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.statsmodels
+    python_version: 3.12.10
+  statsmodels:
+    code: null
+    data: model.statsmodels
+    statsmodels_version: 0.14.6
+mlflow_version: 3.8.1
+model_id: m-856911f8b0e846338ecf86024e609a64
+model_size_bytes: 119952
+model_uuid: m-856911f8b0e846338ecf86024e609a64
+prompts: null
+run_id: 7c11beac45d844e1bcf9b9bcb79d199b
+utc_time_created: '2026-01-09 21:07:58.002048'

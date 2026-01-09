@@ -1,0 +1,20 @@
+[
+  {
+    "iteration": 5,
+    "trigger_rmse": 329390.36450602976,
+    "threshold": 307448.33424187015,
+    "train_size": 30
+  },
+  {
+    "iteration": 8,
+    "trigger_rmse": 628498.3245588618,
+    "threshold": 307448.33424187015,
+    "train_size": 36
+  },
+  {
+    "iteration": 10,
+    "trigger_rmse": 459927.01027467527,
+    "threshold": 307448.33424187015,
+    "train_size": 40
+  }
+]
