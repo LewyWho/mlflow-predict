@@ -46,11 +46,11 @@ project/
 
   artifacts/
 
-    logs/
+  logs/
 
-    plots/
+  plots/
 
-    models/
+  models/
 
   mlruns/              # сохранение MLflow (автоматически)
 
